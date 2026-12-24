@@ -1,9 +1,38 @@
-# Web page to EPUB converter
+# Web to reMarkable (unofficial)
 
-The core of a Firefox extension (desktop and Android) that sends articles to a reMarkable tablet.
-So far this is only the converter: a page goes in, an EPUB comes out. There is no popup, login or upload yet.
+A Firefox extension, for desktop and Android, that turns the article you are reading into an EPUB for a reMarkable
+tablet. So far it saves the EPUB as a download. Logging in and sending it straight to the tablet come later.
 
-## How it works
+## Try it
+
+```shell
+npm install
+npm run build    # writes out/extension and out/web-to-remarkable.zip
+```
+
+**Desktop:** open `about:debugging#/runtime/this-firefox`, choose "Load Temporary Add-on" and pick
+`out/web-to-remarkable.zip`. It stays until you close Firefox.
+
+**Android:** connect the phone by USB with USB debugging on, and turn on "Remote debugging via USB" in the settings of
+Firefox. Then, with `adb` installed:
+
+```shell
+adb devices      # shows the device id
+npx web-ext run --source-dir out/extension --target firefox-android --firefox-apk org.mozilla.firefox --android-device <device id>
+```
+
+The extension is in the Firefox menu, under Extensions.
+
+## Parts of the extension
+
+- `popup.ts` is the window that opens from the toolbar or menu. It puts `content.ts` into the page when you tap the button.
+- `content.ts` converts the page and saves the EPUB.
+- `background.ts` resizes images, and downloads the ones the page itself may not read.
+
+The extension can only read a page after you open its popup there. Access to all websites is optional, and only used
+for images stored on another site.
+
+## How the converter works
 
 `convertPage()` in `src/converter/index.ts` runs these steps on a copy of the page:
 
@@ -13,12 +42,12 @@ So far this is only the converter: a page goes in, an EPUB comes out. There is n
 4. `images.ts` downloads images. One that fails leaves a visible note and a warning.
 5. `epub.ts` adds the title, author, date and contents list, and zips the EPUB.
 
-`browser-image.ts` downloads and resizes images with browser APIs. The automated tests use a stand-in for it, because they do not run in a browser.
+`browser-image.ts` resizes images with browser APIs. The automated tests do not run in a browser, so they use a
+stand-in for it and do not cover the popup, `content.ts` or `background.ts`. Try those in Firefox after changing them.
 
 ## Commands
 
 ```shell
-npm install
 npm test             # convert the test pages and check the results
 npm run typecheck
 npm run test:epub    # validate the EPUBs; needs Java and `pip install epubcheck`

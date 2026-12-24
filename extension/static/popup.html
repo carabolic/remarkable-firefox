@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Save article for reMarkable</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <main>
+      <p id="page"></p>
+      <label><input type="checkbox" id="images" checked /> Include images</label>
+      <button id="download" class="primary">Download EPUB</button>
+      <p id="status" role="status"></p>
+      <div id="access" hidden>
+        <button id="allow" class="primary">Allow access to images</button>
+        <button id="skip">Download without them</button>
+      </div>
+    </main>
+  </body>
+</html>

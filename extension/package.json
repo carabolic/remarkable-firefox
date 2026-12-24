@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "vite-node scripts/build.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "build:samples": "vite-node scripts/build-samples.ts",
@@ -14,8 +15,10 @@
     "jszip": "^3.10.2"
   },
   "devDependencies": {
+    "@types/firefox-webext-browser": "^143.0.1",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
     "jsdom": "^31.3.0",
     "typescript": "^7.1.2",
     "vite-node": "^6.0.0",

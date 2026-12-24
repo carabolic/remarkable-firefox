@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Web to reMarkable (unofficial)",
+  "version": "0.1.0",
+  "description": "Turns the article you are reading into an EPUB for your reMarkable tablet. Not affiliated with reMarkable AS.",
+  "icons": { "48": "icon.svg", "96": "icon.svg" },
+  "action": {
+    "default_title": "Save article for reMarkable",
+    "default_popup": "popup.html",
+    "default_icon": "icon.svg"
+  },
+  "background": { "scripts": ["background.js"] },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_host_permissions": ["*://*/*"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{6f0b7f5e-3c55-4c0e-9d0a-5b7d3f1a8c42}",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    },
+    "gecko_android": { "strict_min_version": "142.0" }
+  }
+}

@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light dark;
+  font: 16px/1.4 system-ui, sans-serif;
+}
+body {
+  margin: 0;
+  background: light-dark(#fff, #2b2a33);
+  color: light-dark(#15141a, #fbfbfe);
+}
+main {
+  box-sizing: border-box;
+  /* On desktop the popup takes its size from this; on Android it fills the screen. */
+  width: 20rem;
+  padding: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+html.android main { width: auto; }
+p { margin: 0; overflow-wrap: anywhere; }
+#page { font-weight: 600; }
+#status:empty { display: none; }
+#status.error { color: light-dark(#b00020, #ff9aa2); }
+label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+}
+input { width: 1.25rem; height: 1.25rem; margin: 0; }
+button {
+  font: inherit;
+  width: 100%;
+  min-height: 2.75rem;
+  border: 1px solid light-dark(#8f8f9d, #8f8f9d);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: inherit;
+}
+button.primary { background: #0a63c9; border-color: #0a63c9; color: #fff; font-weight: 600; }
+button:disabled { opacity: 0.55; }
+button:focus-visible, input:focus-visible { outline: 3px solid light-dark(#0a63c9, #7cc0ff); outline-offset: 2px; }
+#access { display: grid; gap: 0.75rem; }
+#access[hidden] { display: none; }

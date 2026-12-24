@@ -5,14 +5,8 @@ const MAX_WIDTH = 1620;
 const MAX_HEIGHT = 2160;
 const JPEG_QUALITY = 0.85;
 
-/**
- * Loads an image with browser APIs. Run it where the extension may fetch from
- * other sites, normally the background page.
- */
-export async function loadBrowserImage(url: string, signal?: AbortSignal): Promise<EpubImage> {
-  const response = await fetch(url, { signal });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  const blob = await response.blob();
+/** Converts a downloaded image to a format and size that suit the tablet. */
+export async function toEpubImage(blob: Blob): Promise<EpubImage> {
   const { source, width, height, close } = await decode(blob);
   try {
     const scale = Math.min(1, MAX_WIDTH / width, MAX_HEIGHT / height);
