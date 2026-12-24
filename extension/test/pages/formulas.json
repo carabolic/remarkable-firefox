@@ -1,0 +1,29 @@
+{
+  "url": "https://wiki.example.org/wiki/Pendulum",
+  "title": "Pendulum",
+  "lang": "en",
+  "contains": [
+    "Period by length",
+    "2.837",
+    "Shown by Galileo"
+  ],
+  "excludes": [
+    "VISUALCOPY",
+    "\\sqrt",
+    "x^2"
+  ],
+  "headings": [
+    "h1 Pendulum",
+    "h2 Period",
+    "h2 Measured values",
+    "h2 Notes"
+  ],
+  "images": 0,
+  "xhtml": [
+    "<msqrt>",
+    "<msup>",
+    "class=\"wide\"",
+    "href=\"#cite_note-1\"",
+    "id=\"cite_note-1\""
+  ]
+}

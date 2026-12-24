@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Retrying requests without making things worse</title>
+<meta name="author" content="Jon Pike">
+</head>
+<body>
+<article class="post"><h1>Retrying requests without making things worse</h1>
+<p>A retry is a bet that the next attempt will go better than the last, and when a server is overloaded, that bet makes the overload worse.</p>
+<p>The usual answer is to wait longer after each failure, and to add some randomness, so that clients do not all come back at the same moment.</p>
+<h3>The simple version</h3>
+<div class="highlight"><pre><button class="copy">Copy</button><code class="language-python"><span class="k">def</span> <span class="nf">retry</span>(call, tries=<span class="mi">5</span>):
+    <span class="k">for</span> n <span class="k">in</span> range(tries):
+        <span class="k">if</span> n &lt; tries &amp;&amp; call():
+            <span class="k">return</span> True
+</code></pre></div>
+<p>Indentation matters in this example, so check it survives, and note that <code>tries</code> counts the first attempt as well.</p>
+<h3>With line numbers</h3>
+<table class="highlighttable"><tr><td class="linenos"><pre>1
+2
+3</pre></td><td class="code"><pre>wait = base * 2 ** n
+wait += random()
+sleep(wait)</pre></td></tr></table>
+<h5>A skipped heading level</h5>
+<p>Some sites jump straight from one heading level to another, usually for the font size, which confuses readers that build a table of contents.</p>
+<p>Finally, set a limit on the total time, because a user who has already left will not benefit from a tenth attempt.</p></article>
+</body>
+</html>

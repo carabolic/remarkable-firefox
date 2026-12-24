@@ -1,0 +1,14 @@
+{
+  "url": "https://akhbar.example.com/maktaba",
+  "title": "المكتبة القديمة تفتح أبوابها",
+  "lang": "ar",
+  "dir": "rtl",
+  "contains": [
+    "أربعين ألف كتاب"
+  ],
+  "excludes": [],
+  "headings": [
+    "h1 المكتبة القديمة تفتح أبوابها"
+  ],
+  "images": 0
+}

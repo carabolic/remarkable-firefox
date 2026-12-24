@@ -1,0 +1,24 @@
+{
+  "url": "https://travel.example.net/lofoten/",
+  "title": "A week on the islands",
+  "lang": "en",
+  "contains": [
+    "The ferry, just before five",
+    "[Image not available: Cards on a table]",
+    "never get dark in June"
+  ],
+  "excludes": [],
+  "headings": [
+    "h1 A week on the islands"
+  ],
+  "images": 2,
+  "requests": [
+    "https://travel.example.net/lofoten/ferry.jpg",
+    "https://travel.example.net/img/racks-1400.webp",
+    "https://travel.example.net/img/gone.jpg"
+  ],
+  "failing": [
+    "https://travel.example.net/img/gone.jpg"
+  ],
+  "warnings": 1
+}

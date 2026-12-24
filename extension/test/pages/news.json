@@ -1,0 +1,26 @@
+{
+  "url": "https://news.example.com/2026/harbour-bridge",
+  "title": "Harbour bridge reopens after repairs",
+  "byline": "Mara Lind",
+  "publishedTime": "2026-03-14T07:30:00Z",
+  "lang": "en",
+  "contains": [
+    "eleven months after engineers",
+    "We could have been faster",
+    "yearly inspections"
+  ],
+  "excludes": [
+    "cookies",
+    "ADVERTISEMENT",
+    "Related stories",
+    "Share on Facebook",
+    "waste of money",
+    "newsletter"
+  ],
+  "headings": [
+    "h1 Harbour bridge reopens after repairs",
+    "h2 Why it took so long",
+    "h2 What happens next"
+  ],
+  "images": 0
+}

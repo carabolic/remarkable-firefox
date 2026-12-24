@@ -1,0 +1,28 @@
+{
+  "url": "https://mag.example.com/film/review",
+  "title": "The quiet film everyone is talking about",
+  "lang": "en",
+  "contains": [
+    "[Video: Official trailer]",
+    "Badly nested paragraph",
+    "Text inside a custom element",
+    "A script link"
+  ],
+  "excludes": [
+    "document.title"
+  ],
+  "headings": [
+    "h1 The quiet film everyone is talking about"
+  ],
+  "images": 0,
+  "xhtml": [
+    "href=\"https://www.youtube.com/embed/abc123\"",
+    "href=\"https://mag.example.com/film/more\""
+  ],
+  "xhtmlExcludes": [
+    "javascript:",
+    "my-widget",
+    "1 bad id",
+    "<ul><p"
+  ]
+}

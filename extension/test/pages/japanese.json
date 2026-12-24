@@ -1,0 +1,16 @@
+{
+  "url": "https://blog.example.jp/tea",
+  "title": "お茶をいれる時間",
+  "lang": "ja",
+  "contains": [
+    "七十度くらい"
+  ],
+  "excludes": [],
+  "headings": [
+    "h1 お茶をいれる時間"
+  ],
+  "images": 0,
+  "xhtml": [
+    "<rt>きゅうす</rt>"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://dev.example.org/blog/retry",
+  "title": "Retrying requests without making things worse",
+  "byline": "Jon Pike",
+  "lang": "en",
+  "contains": [
+    "    for n in range(tries):\n        if n < tries && call():\n            return True",
+    "wait = base * 2 ** n\nwait += random()\nsleep(wait)"
+  ],
+  "excludes": [
+    "Copy",
+    "1\n2\n3"
+  ],
+  "headings": [
+    "h1 Retrying requests without making things worse",
+    "h2 The simple version",
+    "h2 With line numbers",
+    "h3 A skipped heading level"
+  ],
+  "images": 0
+}
