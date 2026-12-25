@@ -5,6 +5,9 @@ tablet. So far it saves the EPUB as a download. Logging in and sending it straig
 
 ## Try it
 
+You need Node.js 22 or newer (built and tested with 22.24 on Linux). For the exact same build, use `npm ci`, which
+installs the versions in `package-lock.json`.
+
 ```shell
 npm install
 npm run build    # writes out/extension and out/web-to-remarkable.zip
